@@ -1,0 +1,10 @@
+[project]
+name = "mcp-postgres"
+version = "0.1.0"
+description = "MCP server for PostgreSQL"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastmcp>=2.14.4",
+    "psycopg2-binary>=2.9.11",
+]
